@@ -36,6 +36,10 @@
 * [PEB Walking & Custom GetModuleHandle](maldev/peb-walking-and-custom-getmodulehandle.md)
 * [Return Address Spoofing](maldev/return-address-spoofing.md)
 
+## Debugger&#x20;
+
+* [UveDBG](debugger/uvedbg.md)
+
 ## Windows
 
 * [Windows Versions](windows/windows-versions.md)
